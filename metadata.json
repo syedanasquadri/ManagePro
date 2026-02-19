@@ -1,0 +1,8 @@
+{
+  "name": "ManagePro",
+  "description": "A modern, AI-enhanced to-do list and notes organizer with a sleek dashboard, intuitive note-taking, and customizable settings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
